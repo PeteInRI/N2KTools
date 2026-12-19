@@ -1,0 +1,14 @@
+copy a file from Linux to windows in ps:   scp pi@192.168.1.190:~/scripts/replay1.py "c:\users\ptr61\ProjectFolder\"
+copy a file to Linux from windows in ps:   scp C:\Users\ptr61\PycharmProjects\N2KTools\tutorial.py pi@192.168.1.190:~/scripts/ 
+
+On Windows:
+	python -m serial.tools.list_ports -v
+shows all com ports: VID:PID=0483:A217 is the YD gateway
+
+On PI:
+	python pi-test-app.py --period 0.005
+runs the transmitter sending messages every .005 seconds
+
+On Windows:
+	python win-record.py 
+in the console window of pycharm
