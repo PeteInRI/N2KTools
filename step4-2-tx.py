@@ -1,3 +1,7 @@
+#use this to test the recording function
+# increase the data rate to see how fast recording will proceed without loosing frames
+# data field has a counter, so missed frames will show up
+
 import time
 
 import can
