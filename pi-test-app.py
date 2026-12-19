@@ -1,4 +1,9 @@
 """Phase 1: send a raw test frame at an interval and display all received frames."""
+
+#python app.py                       # transmit every second, show everything
+#python app.py --period 0.1          # transmit at 10 Hz
+#python app.py --no-tx               # listen only
+
 import argparse
 import threading
 import time
@@ -94,7 +99,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-Run it:
-python app.py                       # transmit every second, show everything
-python app.py --period 0.1          # transmit at 10 Hz
-python app.py --no-tx               # listen only
+
+
